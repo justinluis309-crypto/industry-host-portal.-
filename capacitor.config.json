@@ -1,0 +1,6 @@
+{
+  "appId": "com.justinluis.companieshoster",
+  "appName": "Companies Hoster",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

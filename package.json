@@ -1,0 +1,11 @@
+{
+  "name": "industry-host-portal",
+  "version": "1.0.0",
+  "description": "App to host companies and generate promotional ads.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Your Name",
+  "license": "ISC"
+}

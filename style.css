@@ -1,0 +1,31 @@
+/* General App Styling */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9; /* Professional soft background */
+    color: #333;
+}
+
+header {
+    background-color: #6200ea; /* Professional purple */
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+main {
+    padding: 10px;
+}
+
+/* Ensure the iframe looks like part of the app */
+iframe {
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
